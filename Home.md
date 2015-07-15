@@ -17,9 +17,11 @@ From the widest point of view, here is the curriculum by week:
 8. Web App Patterns
 9. Web App Patterns
 
-However, this overview hides many layers of complexity.  To dig one level deeper and see broad daily topics (plus the reasoning behind some of the ordering decisions), read [this detailed week-by-week page](Curriculum).
+However, this overview hides many layers of complexity.  To dig one level deeper and see broad daily topics (plus the reasoning behind some of the ordering decisions), read [this week-by-week page](Curriculum).
 
-For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [the weekly course web pages here](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet here](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing).
+Since the main purpose of this repository is to keep track of assignments and other activities for particular days of this particular curriculum, this [time-based map](All-Activities) is a good way to slice it.
+
+For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [the weekly course web pages](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing).
 
 
 #### Laying the Groundwork
@@ -41,14 +43,16 @@ Of course, WAY more can be said than what I've outlined here, and I'll cover gen
 
 Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you've noticed that we ask the students to do many different activities.  I break these down into the following categories:
 
-* [Exercises/Problems-of-the-day](Student-Activity-Types#exercises)
 * [Challenges](Student-Activity-Types#challenges)
+* [Exercises/Problems-of-the-day](Student-Activity-Types#exercises)
 * [Assignments](Student-Activity-Types#assignments)
 * [Projects](Student-Activity-Types#)
 * [Readings](Student-Activity-Types#readings) - mostly optional
 * [Workshops](Student-Activity-Types#workshops) - definitely optional
 
-Secondary Requirements:
+This repository contains write-ups for all of these activities.  They take a variety of forms, from discussion challenges to typical interview questions to test-heavy assignments to cross-class projects.  As mentioned above, a full list of these tied with specific days of the curriculum can be found [here](All-Activities).
+
+It's worth noting that many of the evening assignments and weekend projects
 
 * [Pair Programming](Secondary-Assignment-Goals#) *(grey)*
 * [Testing and TDD](Secondary-Assignment-Goals#) *(pink)*
