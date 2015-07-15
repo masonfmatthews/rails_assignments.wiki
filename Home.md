@@ -31,7 +31,7 @@ You're no doubt wondering what the heck all those columns and colors meant on th
 * Gather student feedback often
 * Record!
 
-Of course, way more can be said than what I've outlined here, and I'll cover general human learning principles [later](Secondary-Lecture-Topics).  Just wanted to get us on the same page.
+Of course, way more can be said than what I've outlined here, and I'll cover general human learning principles [on a different page](Secondary-Lecture-Topics).  Just wanted to get us on the same page.
 
 #### Student Activity Approach
 
@@ -44,7 +44,7 @@ Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://
 * Workshops
 * Projects
 
-You can read [more about these activities here](Assignment-Types).
+You can read [more about these activities here](Student-Activity-Types).
 
 Secondary Goals:
 
