@@ -41,27 +41,21 @@ Of course, WAY more can be said than what I've outlined here, and I'll cover gen
 
 Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you've noticed that we ask the students to do many different activities.  I break these down into the following categories:
 
-* Exercises ("Problem of the Day")
-* Challenges
-* Assignments
-* Readings
-* Workshops
-* Projects
+* [Exercises](Student-Activity-Types#exercises) *("Problem of the Day")*
+* [Challenges](Student-Activity-Types#challenges)
+* [Assignments](Student-Activity-Types#assignments)
+* [Projects](Student-Activity-Types#)
+* [Readings](Student-Activity-Types#readings) - mostly optional
+* [Workshops](Student-Activity-Types#workshops) - definitely optional
 
-You can read [more about these activities here](Student-Activity-Types).
+Secondary Requirements:
 
-Secondary Goals:
-
-* Pair Programming
-* Testing and TDD
-* Estimation Practice
-* Working with Legacy Code
-* Deployment to Heroku
-* README Writing
-* ERDs
-* Workflow Diagramming
-
-These secondary goals are described in [more detail here](Secondary-Assignment-Goals).
+* [Pair Programming](Secondary-Assignment-Goals#) (grey)
+* [Testing and TDD](Secondary-Assignment-Goals#) (pink)
+* [Estimation](Secondary-Assignment-Goals#) (orange)
+* [Data and Workflow Diagramming](Secondary-Assignment-Goals#) (yellow)
+* [Working with Legacy Code](Secondary-Assignment-Goals#) (green)
+* [Deployment to Heroku](Secondary-Assignment-Goals#) (blue)
 
 
 #### How Lecture Goes
@@ -75,15 +69,11 @@ Flow
 * Instructor Lecture
 * Homework Prep
 
-You can read [more about these components here](Lecture-Components).
-
 Secondary Topics
 
-* Human Learning: To learn, you should...
-* Agile Practices
-* git and GitHub Practices
-
-These secondary topics are described in [more detail here](Secondary-Lecture-Topics).
+* [Human Learning Principles](Secondary-Lecture-Topics#learning)
+* [Agile Practices](Secondary-Lecture-Topics#agile)
+* [git and GitHub Practices](Secondary-Lecture-Topics#git)
 
 
 #### What Happens Between Lectures
