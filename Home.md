@@ -50,12 +50,12 @@ Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://
 
 Secondary Requirements:
 
-* [Pair Programming](Secondary-Assignment-Goals#) (grey)
-* [Testing and TDD](Secondary-Assignment-Goals#) (pink)
-* [Estimation](Secondary-Assignment-Goals#) (orange)
-* [Data and Workflow Diagramming](Secondary-Assignment-Goals#) (yellow)
-* [Working with Legacy Code](Secondary-Assignment-Goals#) (green)
-* [Deployment to Heroku](Secondary-Assignment-Goals#) (blue)
+* [Pair Programming](Secondary-Assignment-Goals#) *(grey)*
+* [Testing and TDD](Secondary-Assignment-Goals#) *(pink)*
+* [Estimation](Secondary-Assignment-Goals#) *(orange)*
+* [Data and Workflow Diagramming](Secondary-Assignment-Goals#) *(yellow)*
+* [Working with Legacy Code](Secondary-Assignment-Goals#) *(green)*
+* [Deployment to Heroku](Secondary-Assignment-Goals#) *(blue)*
 
 
 #### How Lecture Goes
