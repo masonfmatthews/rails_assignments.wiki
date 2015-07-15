@@ -5,7 +5,7 @@ Specifically, this is a Ruby and Rails curriculum being taught over 9 weeks of l
 
 #### Overview
 
-From the widest point of view, this curriculum covers the following weekly topics:
+From the widest point of view, here is the curriculum by week:
 
 1. Ruby
 2. OOP and Testing
@@ -22,9 +22,9 @@ However, this overview hides many layers of complexity.  To dig one level deeper
 For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [the weekly course web pages here](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet here](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing).
 
 
-#### Some Teaching Principles
+#### Laying the Groundwork
 
-You're no doubt wondering what the heck all those columns and colors meant on the spreadsheet.  Hold onto that question for a moment.  Before we go over that, let's talk about a few teaching principles.  When teaching adults, please keep the following in mind:
+You're no doubt wondering what the heck all those columns and colors meant on the spreadsheet.  Hold on to that question for a moment.  Before we go over that, let's talk about a few teaching principles.  When teaching adults, please keep the following in mind:
 
 * [Use pre-work to your advantage](Teaching-Principles#prework)
 * [Describe the future in advance](Teaching-Principles#future)
@@ -37,11 +37,11 @@ You're no doubt wondering what the heck all those columns and colors meant on th
 Of course, WAY more can be said than what I've outlined here, and I'll cover general human learning principles [on a different page](Secondary-Lecture-Topics).  Just wanted to get us on the same page.
 
 
-#### Student Activity Approach
+#### What Students Do
 
 Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you've noticed that we ask the students to do many different activities.  I break these down into the following categories:
 
-* Exercises
+* Exercises ("Problem of the Day")
 * Challenges
 * Assignments
 * Readings
@@ -64,18 +64,16 @@ Secondary Goals:
 These secondary goals are described in [more detail here](Secondary-Assignment-Goals).
 
 
-#### In-Lecture Approach
+#### How Lecture Goes
 
 Flow
 
 * Homework Review
-* Challenge (weeks 3-9)
+* Challenge *(during weeks 3-9)*
 * Break
-* Main Lecture, including (in various orders):
-  * Problem of the Day (weeks 1-5, occasionally afterwards)
-  * Instructor Lecture
-  * Break
-  * Homework Prep
+* Problem of the Day *(during weeks 1-5)*
+* Instructor Lecture
+* Homework Prep
 
 You can read [more about these components here](Lecture-Components).
 
@@ -87,7 +85,8 @@ Secondary Topics
 
 These secondary topics are described in [more detail here](Secondary-Lecture-Topics).
 
-#### Post-Lecture Approach
+
+#### What Happens Between Lectures
 
 * Homework feedback
 * Student assistance
