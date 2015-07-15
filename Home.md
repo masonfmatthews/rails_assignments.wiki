@@ -34,14 +34,14 @@ You're no doubt wondering what the heck all those columns and colors meant on th
 * [Stay on top of accountability](Teaching-Principles#accountability)
 * [Record lectures](Teaching-Principles#recording)
 
-Of course, WAY more can be said than what I've outlined here, and I'll cover general human learning principles [on a different page](Secondary-Lecture-Topics).  Just wanted to get us on the same page.
+Of course, WAY more can be said than what I've outlined here, and I'll cover general human learning principles [on a different page](Secondary-Lecture-Topics).  Just wanted to get us started.
 
 
 #### What Students Do
 
 Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you've noticed that we ask the students to do many different activities.  I break these down into the following categories:
 
-* [Exercises](Student-Activity-Types#exercises) *("Problem of the Day")*
+* [Exercises/Problems-of-the-day](Student-Activity-Types#exercises)
 * [Challenges](Student-Activity-Types#challenges)
 * [Assignments](Student-Activity-Types#assignments)
 * [Projects](Student-Activity-Types#)
@@ -63,8 +63,8 @@ Secondary Requirements:
 Flow
 
 * Homework Review
-* Challenge *(during weeks 3-9)*
-* Problem of the Day *(during weeks 1-5)*
+* [Challenge](Student-Activity-Types#challenges) *(during weeks 3-9)*
+* [Problem-of-the-Day](Student-Activity-Types#exercises) *(during weeks 1-5)*
 * Instructor Lecture
 * Homework Prep
 
