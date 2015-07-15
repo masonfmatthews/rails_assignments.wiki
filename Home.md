@@ -18,11 +18,13 @@ From the widest point of view, this curriculum takes the following weekly approa
 
 However, this overview hides many layers of complexity.  To dig one level deeper and see broad daily topics (plus the reasoning behind some of the ordering decisions), read [this detailed week-by-week page](Curriculum).
 
-For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore weekly course web pages here.  If you would rather see the curriculum in a matrix, take a look at the curriculum spreadsheet here.
+For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [weekly course web pages here](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet here](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing).
 
 #### Lecture Approach
 
-If you choose the spreadsheet, you'll notice many 
+If you choose to look at [the spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you'll notice that each lecture has many components.  These include:
+
+* 
 
 #### Types of Student Activities
 
