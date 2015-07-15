@@ -18,15 +18,24 @@ From the widest point of view, this curriculum takes the following weekly approa
 
 However, this overview hides many layers of complexity.  To dig one level deeper and see broad daily topics (plus the reasoning behind some of the ordering decisions), read [this detailed week-by-week page](Curriculum).
 
-For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [weekly course web pages here](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet here](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing).
+For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [the weekly course web pages here](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet here](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing).
 
-#### Lecture Approach
+#### Some Teaching Principles
 
-If you choose to look at [the spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you'll notice that each lecture has many components.  These include:
+You're no doubt wondering what the heck all those columns and colors meant on the spreadsheet.  Hold onto that question for a moment.  Before we go over that, we should make sure that we're on the same page regarding a few teaching principles.  When teaching adults, please keep the following in mind:
 
-* 
+* Make the path clear in advance
+* Set clear objectives when asking students to take something on
+* Tell them what's going on in their own minds
+* Use pre-work to your advantage
+* Gather student feedback often
+* Record!
 
-#### Types of Student Activities
+Of course, way more can be said than what I've outlined here, and I'll cover general human learning principles [later](Secondary-Lecture-Topics).  Just wanted to get us on the same page.
+
+#### Student Activity Approach
+
+Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you've noticed that we ask the students to do many different activities.  I break these down into the following categories:
 
 * Exercises
 * Challenges
@@ -35,7 +44,9 @@ If you choose to look at [the spreadsheet](https://docs.google.com/spreadsheets/
 * Workshops
 * Projects
 
-#### Assignment Secondary Goals
+You can read [more about these activities here](Assignment-Types).
+
+Secondary Goals:
 
 * Pair Programming
 * Testing and TDD
@@ -46,42 +57,33 @@ If you choose to look at [the spreadsheet](https://docs.google.com/spreadsheets/
 * ERDs
 * Workflow Diagramming
 
-#### Lecture Flow
+These secondary goals are described in [more detail here](Secondary-Assignment-Goals).
+
+#### In-Lecture Approach
+
+Flow
 
 * Homework Review
 * Challenge (weeks 3-9)
 * Break
-* Problem of the Day (weeks 1-5, occasionally afterwards)
-* New Lecture Content
-* Homework Prep
+* Main Lecture, including (in various orders):
+  * Problem of the Day (weeks 1-5, occasionally afterwards)
+  * Instructor Lecture
+  * Break
+  * Homework Prep
 
-#### Lecture Secondary Topics
+You can read [more about these components here](Lecture-Components).
+
+Secondary Topics
 
 * Human Learning: To learn, you should...
-  * Get related knowledge in advance
-  * Expect to exert effort
-  * Try before being taught
-  * Review when memory is stale
-  * Scar in moderation
-  * Retrieve rather than re-expose
-  * Interleave topics
-  * Elaborate rather than repeat
-  * Study concept over implementation
-  * Use short feedback loops
 * Agile Practices
-  * Iterate with rigorous data collection and reflection
-  * Estimating is hard
-  * Hammer-user vs. shiny-object
-  * All code becomes legacy code
-  * Debugging is everywhere
-  * Data-first vs. behavior-first
-  * Start small
-  * Style matters early (sadly)
-  * Consider technical debt
 * git and GitHub Practices
-  * init, add, commit, push
-  * fork, clone, pull, .gitignore
-  * pull, branch, merge, stash
-  * branch, pull request, merge
-  * Common git workflows (e.g. Gitflow)
-  * reset, rebase, filter-branch
+
+These secondary topics are described in [more detail here](Secondary-Lecture-Topics).
+
+#### Post-Lecture Approach
+
+* Homework feedback
+* Student assistance
+* Use of TA
