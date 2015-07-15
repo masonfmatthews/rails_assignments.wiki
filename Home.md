@@ -1,6 +1,6 @@
 Welcome!  If you're reading this, let's assume that you're interested in teaching aspiring software developers.  This wiki offers advice and structure on this topic, and it assumes that the material is being taught to adults in an immersive code school environment.  
 
-Specifically, this is a Ruby and Rails curriculum being taught over 9 weeks of lecture at the Iron Yard campus in Durham, NC, and was developed by Mason F. Matthews.  Lectures are assumed to last between 3 and 3.5 hours (including break time) and to occur 4 days per week.  It's possible that some of this applies in other settings and to other courses, but your mileage may vary.
+Specifically, this is a Ruby and Rails curriculum being taught over 9 weeks of lecture at the Iron Yard campus in Durham, NC, and was developed by Mason F. Matthews.  Lectures are assumed to last between 3 and 3.5 hours (including break time) and to occur 4 days per week.  It's possible that some of this applies in other settings/cities and to other courses, but your mileage may vary.
 
 
 #### Overview
@@ -64,10 +64,13 @@ Flow
 
 * Homework Review
 * Challenge *(during weeks 3-9)*
-* Break
 * Problem of the Day *(during weeks 1-5)*
 * Instructor Lecture
 * Homework Prep
+
+Breaks happen when breaks are needed.  I usually don't like to go more than an hour without a break, but if I do, the break is longer.
+
+You'll notice the "In-Class/Live-Coding" column in the spreadsheet...
 
 Secondary Topics
 
