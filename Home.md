@@ -16,7 +16,7 @@ From the widest point of view, this curriculum takes the following weekly approa
 8. Web App Patterns
 9. Web App Patterns
 
-However, this overview hides many layers of complexity.  To dig one level deeper and see broad daily topics (plus the reasoning behind some of the ordering decisions), read this detailed week-by-week page.
+However, this overview hides many layers of complexity.  To dig one level deeper and see broad daily topics (plus the reasoning behind some of the ordering decisions), read [this detailed week-by-week page](Curriculum).
 
 For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore weekly course web pages here.  If you would rather see the curriculum in a matrix, take a look at the curriculum spreadsheet here.
 
