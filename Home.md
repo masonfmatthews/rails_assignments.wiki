@@ -2,6 +2,7 @@ Welcome!  If you're reading this, let's assume that you're interested in teachin
 
 Specifically, this is a Ruby and Rails curriculum being taught over 9 weeks of lecture at the Iron Yard campus in Durham, NC, and was developed by Mason F. Matthews.  Lectures are assumed to last between 3 and 3.5 hours (including break time) and to occur 4 days per week.  It's possible that some of this applies in other settings and to other courses, but your mileage may vary.
 
+
 #### Overview
 
 From the widest point of view, this curriculum covers the following weekly topics:
@@ -20,18 +21,21 @@ However, this overview hides many layers of complexity.  To dig one level deeper
 
 For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [the weekly course web pages here](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet here](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing).
 
+
 #### Some Teaching Principles
 
-You're no doubt wondering what the heck all those columns and colors meant on the spreadsheet.  Hold onto that question for a moment.  Before we go over that, we should make sure that we're on the same page regarding a few teaching principles.  When teaching adults, please keep the following in mind:
+You're no doubt wondering what the heck all those columns and colors meant on the spreadsheet.  Hold onto that question for a moment.  Before we go over that, let's talk about a few teaching principles.  When teaching adults, please keep the following in mind:
 
-* Make the path clear in advance
-* Set clear objectives when asking students to take something on
-* Tell them what's going on in their own minds
-* Use pre-work to your advantage
-* Gather student feedback often
-* Record!
+* [Use pre-work to your advantage](Teaching-Principles#prework)
+* [Describe the future in advance](Teaching-Principles#future)
+* [Set clear objectives for student work](Teaching-Principles#objectives)
+* [Gather student feedback often](Teaching-Principles#feedback)
+* [Tell students what's going on in their own minds](Teaching-Principles#metacognition)
+* [Stay on top of accountability](Teaching-Principles#accountability)
+* [Record lectures](Teaching-Principles#recording)
 
-Of course, way more can be said than what I've outlined here, and I'll cover general human learning principles [on a different page](Secondary-Lecture-Topics).  Just wanted to get us on the same page.
+Of course, WAY more can be said than what I've outlined here, and I'll cover general human learning principles [on a different page](Secondary-Lecture-Topics).  Just wanted to get us on the same page.
+
 
 #### Student Activity Approach
 
@@ -58,6 +62,7 @@ Secondary Goals:
 * Workflow Diagramming
 
 These secondary goals are described in [more detail here](Secondary-Assignment-Goals).
+
 
 #### In-Lecture Approach
 

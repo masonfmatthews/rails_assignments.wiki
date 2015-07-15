@@ -1,4 +1,6 @@
-### Week 1 - Ruby
+#### Week 1 - Ruby
+
+The first three days of the first week cover the basics of procedural programming and data structures in Ruby, and are more in-depth discussions of what the students
 
 * Ruby Basics
 * Control Flow
@@ -12,7 +14,7 @@ Non-code discussions beginning this week:
 1. The process of human learning
 1. Git and GitHub
 
-### Week 2 - OOP and Testing
+#### Week 2 - OOP and Testing
 
 * Agile Development
 * Testing and TDD
@@ -24,7 +26,7 @@ Non-code discussions beginning this week:
 1. Agile development practices
 1. Pair Programming
 
-### Week 3 - Databases and Rails Models
+#### Week 3 - Databases and Rails Models
 
 * Database Basics
 * Migrations
@@ -37,7 +39,7 @@ Non-code discussions beginning this week:
 1. Troubleshooting and debugging
 1. Working with legacy code
 
-### Week 4 - APIs and Rails Controllers
+#### Week 4 - APIs and Rails Controllers
 
 * HTTP Verbs and Parameters
 * Consuming APIs
@@ -50,7 +52,7 @@ Non-code discussions beginning this week:
 1. Software estimation
 1. Database and workflow diagramming
 
-### Week 5 - HTML and Rails Views
+#### Week 5 - HTML and Rails Views
 
 * HTML and CSS
 * HTML Forms
@@ -63,7 +65,7 @@ Non-code discussions beginning this week:
 1. Real-world GitHub workflows
 1. Marketing yourself/networking
 
-### Week 6 - Rails Features
+#### Week 6 - Rails Features
 
 * The Asset Pipeline
 * SCSS
@@ -75,7 +77,7 @@ Non-code discussions beginning this week:
 
 1. Working on cross-technology teams
 
-### Week 7 - JavaScript
+#### Week 7 - JavaScript
 
 * JavaScript
 * jQuery
@@ -86,7 +88,7 @@ Non-code discussions beginning this week:
 
 1. Finding a good work environment
 
-### Week 8 - Web App Patterns
+#### Week 8 - Web App Patterns
 
 * Indices and Runtime Optimizations
 * Mailers
@@ -97,7 +99,7 @@ Non-code discussions beginning this week:
 
 1. Technical debt mitigation
 
-### Week 9 - Web App Patterns
+#### Week 9 - Web App Patterns
 
 * OAuth
 * Capybara
