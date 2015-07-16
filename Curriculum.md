@@ -1,111 +1,270 @@
 #### Week 1 - Ruby
 
-The first three days of the first week cover the basics of procedural programming and data structures in Ruby, and are more in-depth discussions of what the students
+The first three days of this week cover the basics of procedural programming and data structures in Ruby, and are more in-depth discussions of what the students
 
-* Ruby Basics
-* Control Flow
-* Variables
-* Methods
-* Arrays and Hashes
-* Objects and Classes
+Day 1:
 
-Non-code discussions beginning this week:
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-1. The process of human learning
-1. Git and GitHub
+Day 2:
 
-#### Week 2 - OOP and Testing
 
-* Agile Development
-* Testing and TDD
-* Blocks and Enumerable
-* Inheritance, Composition, and Modules
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-Non-code discussions beginning this week:
+Day 3:
 
-1. Agile development practices
-1. Pair Programming
 
-#### Week 3 - Databases and Rails Models
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-* Database Basics
-* Migrations
-* SQL
-* ActiveRecord
-* Associations and Validations
+Day 4:
 
-Non-code discussions beginning this week:
 
-1. Troubleshooting and debugging
-1. Working with legacy code
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-#### Week 4 - APIs and Rails Controllers
+#### Week 2 -
 
-* HTTP Verbs and Parameters
-* Consuming APIs
-* Creating APIs
-* Rails Fundamentals
-* Routing and Controllers
+Day 1:
 
-Non-code discussions beginning this week:
 
-1. Software estimation
-1. Database and workflow diagramming
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-#### Week 5 - HTML and Rails Views
+Day 2:
 
-* HTML and CSS
-* HTML Forms
-* Rails Views
-* REST
-* Heroku
 
-Non-code discussions beginning this week:
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-1. Real-world GitHub workflows
-1. Marketing yourself/networking
+Day 3:
 
-#### Week 6 - Rails Features
 
-* The Asset Pipeline
-* SCSS
-* Session
-* Authentication and Authorization
-* Nested Attributes
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-Non-code discussions beginning this week:
+Day 4:
 
-1. Working on cross-technology teams
 
-#### Week 7 - JavaScript
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-* JavaScript
-* jQuery
-* Unobtrusive JavaScript
-* AJAX
+#### Week 3 -
 
-Non-code discussions beginning this week:
+Day 1:
 
-1. Finding a good work environment
 
-#### Week 8 - Web App Patterns
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-* Indices and Runtime Optimizations
-* Mailers
-* Background Processing
-* File Uploads and S3
+Day 2:
 
-Non-code discussions beginning this week:
 
-1. Technical debt mitigation
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-#### Week 9 - Web App Patterns
+Day 3:
 
-* OAuth
-* Capybara
-* Visualizations with d3.js
-* Non-Rails Frameworks
 
-Non-code discussions beginning this week:
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
 
-1. Development on large teams
+Day 4:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+#### Week 4 -
+
+Day 1:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 2:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 3:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 4:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+#### Week 5 -
+
+Day 1:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 2:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 3:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 4:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+#### Week 6 -
+
+Day 1:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 2:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 3:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 4:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+#### Week 7 -
+
+Day 1:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 2:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 3:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 4:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+#### Week 8 -
+
+Day 1:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 2:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 3:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 4:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+#### Week 9 -
+
+Day 1:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 2:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 3:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()
+
+Day 4:
+
+
+* Challenge: []()
+* Problem-of-the-Day: []()
+* Assignment: []()

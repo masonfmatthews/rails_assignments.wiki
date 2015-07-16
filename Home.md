@@ -1,6 +1,6 @@
 Welcome!  If you're reading this, let's assume that you're interested in teaching aspiring software developers.  This wiki offers advice and structure on this topic, and it assumes that the material is being taught to adults in an immersive code school environment.  
 
-Specifically, this is a Ruby and Rails curriculum being taught over 9 weeks of lecture at the Iron Yard campus in Durham, NC, and was developed by Mason F. Matthews.  Lectures are assumed to last between 3 and 3.5 hours (including break time) and to occur 4 days per week.  It's possible that some of this applies in other settings/cities and to other courses, but your mileage may vary.
+Specifically, this is a Ruby and Rails curriculum being taught over 9 weeks of lecture at the Iron Yard campus in Durham, NC, and was developed by Mason F. Matthews.  Lectures are assumed to last between 3 and 3.5 hours (including break time) and to occur 4 days per week.  It's likely that some of this applies in other settings/cities and to other courses, but your mileage may vary.
 
 
 #### Overview
@@ -17,26 +17,26 @@ From the widest point of view, here is the curriculum by week:
 8. Web App Patterns
 9. Web App Patterns
 
-However, this overview hides many layers of complexity.  To dig one level deeper and see broad daily topics (plus the reasoning behind some of the ordering decisions), read [this week-by-week page](Curriculum).
-
-Since the main purpose of this repository is to keep track of assignments and other activities for particular days of this particular curriculum, this [time-based map](All-Activities) is a good way to slice it.
+However, this overview hides many layers of complexity.  To dig one level deeper and see broad daily topics (plus the reasoning behind some of the ordering decisions, plus the assignments, challenges, and exercises for each day), read [the detailed curriculum outline](Curriculum).
 
 For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [the weekly course web pages](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing).
 
 
-#### Laying the Groundwork
+#### A Few Comments on Immersive Teaching
 
-You're no doubt wondering what the heck all those columns and colors meant on the spreadsheet.  Hold on to that question for a moment.  Before we go over that, let's talk about a few teaching principles.  When teaching adults, please keep the following in mind:
+You're no doubt wondering what the heck all those columns and colors meant on the spreadsheet.  Hold on to that question for a moment.  Before we go over that, let's talk about a few teaching principles.  There is, of course, much to say about teaching in general, teaching code, and how we learn as humans (I go into that [on a different page](Secondary-Lecture-Topics)).  I leave baseline teaching concepts to other sources, though, and just want to hit on a few techniques and concepts that are critical in this setting (and which may not be immediately obvious).
+
+When teaching adults in an immersive environment, please keep the following in mind:
 
 * [Use pre-work to your advantage](Teaching-Principles#prework)
 * [Describe the future in advance](Teaching-Principles#future)
 * [Set clear objectives for student work](Teaching-Principles#objectives)
-* [Gather student feedback often](Teaching-Principles#feedback)
-* [Tell students what's going on in their own minds](Teaching-Principles#metacognition)
 * [Stay on top of accountability](Teaching-Principles#accountability)
+* [Tell students what's going on in their own minds](Teaching-Principles#metacognition)
 * [Record lectures](Teaching-Principles#recording)
+* [Gather student feedback often](Teaching-Principles#feedback)
 
-Of course, WAY more can be said than what I've outlined here, and I'll cover general human learning principles [on a different page](Secondary-Lecture-Topics).  Just wanted to get us started.
+Of course, WAY more can be said than what I've outlined here.  Just wanted to get us started.
 
 
 #### What Students Do
@@ -66,11 +66,11 @@ It's worth noting that many of the evening assignments and weekend projects
 
 Flow
 
-* Homework Review
-* [Challenge](Student-Activity-Types#challenges) *(during weeks 3-9)*
-* [Problem-of-the-Day](Student-Activity-Types#exercises) *(during weeks 1-5)*
-* Instructor Lecture
-* Homework Prep
+* 30-45 min - Homework Review
+* 15-20 min - [Challenge](Student-Activity-Types#challenges) *(during weeks 3-9)*
+* 15-40 min - [Problem-of-the-Day](Student-Activity-Types#exercises) *(during weeks 1-5)*
+* 60-120 min - Instructor Lecture
+* 5-10 min - Homework Orientation
 
 Breaks happen when breaks are needed.  I usually don't like to go more than an hour without a break, but if I do, the break is longer.
 
