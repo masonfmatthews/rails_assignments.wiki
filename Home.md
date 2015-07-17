@@ -32,11 +32,12 @@ When teaching adults in an immersive environment, please keep the following in m
 * [Describe the future in advance](Teaching-Principles#future)
 * [Set clear objectives for student work](Teaching-Principles#objectives)
 * [Keep a board of lists]()
-* [Make students ask questions in pairs]()
+* [Give students runway]()
 * [Stay on top of accountability](Teaching-Principles#accountability)
 * [Tell students what's going on in their own minds](Teaching-Principles#metacognition)
 * [Record lectures](Teaching-Principles#recording)
 * [Gather student feedback often](Teaching-Principles#feedback)
+* [In lab time, make students ask questions in pairs]()
 
 Of course, WAY more can be said than what I've outlined here.  Just wanted to get us started.
 

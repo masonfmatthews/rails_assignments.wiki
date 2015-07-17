@@ -1,6 +1,6 @@
 #### Week 1 - Ruby
 
-The first three days of this week cover the basics of procedural programming and data structures in Ruby, and are more in-depth discussions of what the students
+The first three days of this week cover the basics of procedural programming and data structures in Ruby, and are more in-depth discussions of what the students practiced in the [prework](http://tiyd-rails-2015-08.github.io/before/exercises.html).  It always appears in the first day that they're bored and you're going to slowly, but stay strong.  As long as students proceed to Hard and Nightmare modes when they finish Normal mode of the first assignment, they'll have plenty to do, and reality sets in in day 2 and they realize that they don't just GET everything.  Day 4 starts classes, which they didn't cover in prework.
 
 Day 1: Control Flow and Variables
 
@@ -28,6 +28,8 @@ Day 4: Classes (and the Object Reveal)
 
 
 #### Week 2 - OOP and Testing
+
+In week 2 I have one consistent codebase to work on through all three nightly assignments 
 
 Day 1: Inheritance and Testing
 
