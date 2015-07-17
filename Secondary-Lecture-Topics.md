@@ -1,4 +1,7 @@
 * Human Learning: To learn, you should...
+
+Speaking about these explicitly (especially the first type) helps students take charge of their own learning and rely on instructors as crutches much less.
+
   * Get related knowledge in advance
   * Expect to exert effort
   * Try before being taught

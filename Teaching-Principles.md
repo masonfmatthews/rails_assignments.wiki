@@ -20,4 +20,6 @@ Prework is an important part of the program, and it's essential that students us
 
 #### <a name="feedback"></a> Gather student feedback often
 
+https://www.youtube.com/watch?v=QMFqhldeCZY
+
 #### <a name="questions"></a> Outside of lecture, make students ask questions in pairs

@@ -43,9 +43,9 @@ When teaching adults in an immersive environment, please try to do the following
 Of course, WAY more can be said than what I've outlined here.  Just wanted to get us started.
 
 
-#### What Students Do
+#### What Students Have To Do
 
-Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you noticed that I ask the students to do many different activities.  I break these down into the following categories:
+Okay, back to it.  If you decided to look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you noticed that I ask the students to do many different activities.  I break these down into the following categories:
 
 * [Challenges](Student-Activity-Types#challenges)
 * [Exercises/Problems-of-the-day](Student-Activity-Types#exercises)
@@ -56,19 +56,19 @@ Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://
 
 This repository contains write-ups for all of these activities.  They take a variety of forms, from [discussion challenges](https://github.com/masonfmatthews/rails_assignments/blob/master/challenges/discuss_supporting_technologies.md) to [typical interview questions](https://github.com/masonfmatthews/rails_assignments/blob/master/challenges/if_challenge.rb) to [test-heavy assignments](https://github.com/masonfmatthews/rails_assignments/tree/master/assignments/battleship) to [legacy re-writes](https://github.com/masonfmatthews/rails_assignments/tree/master/assignments/auction_ajax) to [open-ended projets](https://github.com/masonfmatthews/rails_assignments/tree/master/projects/build_your_own_api) to [cross-class undertakings](https://github.com/masonfmatthews/rails_assignments/tree/master/projects/survey_opossum).  As mentioned above, a full list of these (tied with specific days of the curriculum) can be found [here](All-Activities).
 
-It's worth noting that many of the evening assignments and weekend projects have secondary purposes.  I typically want students to get experience with real-world development practices, and the curriculum spreadsheet tracks these secondary purposes in the colored columns.  The following development practices match with the corresponding colors:
+It's worth noting that many of the evening assignments and weekend projects have secondary purposes.  I want students to get experience with real-world development practices, and the [curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing) tracks these secondary purposes in the colored columns.  The following development practices match with the corresponding colors:
 
-* [Pair Programming](Secondary-Assignment-Goals#) *(grey)*
-* [Testing and TDD](Secondary-Assignment-Goals#) *(pink)*
-* [Estimation](Secondary-Assignment-Goals#) *(orange)*
-* [Data and Workflow Diagramming](Secondary-Assignment-Goals#) *(yellow)*
-* [Working with Legacy Code](Secondary-Assignment-Goals#) *(green)*
-* [Deployment to Heroku](Secondary-Assignment-Goals#) *(blue)*
+* Pair Programming - *(grey)*
+* Testing and TDD - *(pink)*
+* Estimation - *(orange)*
+* Data and Workflow Diagramming - *(yellow)*
+* Working with Legacy Code - *(green)*
+* Deployment to Heroku - *(blue)*
 
 
-#### How Lecture Goes
+#### The Parts of a Lecture
 
-Flow
+The 3-3.5 hours of lecture are usually broken down as follows:
 
 * 30-45 min - Homework Review
 * 15-20 min - [Challenge](Student-Activity-Types#challenges) *(during weeks 3-9)*
@@ -76,19 +76,43 @@ Flow
 * 60-120 min - Instructor Lecture
 * 5-10 min - Homework Kickoff
 
-Breaks happen when breaks are needed.  I usually don't like to go more than an hour without a break, but if I do, the break is longer.
+Breaks happen when breaks are needed.  I don't like for the class to be "on" for more than 75 minutes without a break, but if it is, the eventual break is longer.
 
-You'll notice the "In-Class/Live-Coding" column in the spreadsheet...
+You'll also notice the "In-Class/Live-Coding" column in the spreadsheet.  This is a set of reminders for good motivating problems.  When teaching a new concept, it's ALWAYS best to start the class with a real problem to solve, and then to work through that problem as the motivation for the new technique.  Sometimes it works out to be the same as the problem of the day, but sometimes it's a parallel problem in a different industry/domain.  Regardless, thinking "oh, I'm going to teach about X today" without having a practical reason can reeeeeeally drag.
 
-Secondary Topics
+In addition to the coding curriculum topics, I work in at least one secondary topic per day.  They are very diverse (and usually involve some degree of psychology), but the three basic categories are:
 
 * [Human Learning Principles](Secondary-Lecture-Topics#learning)
 * [Agile Practices](Secondary-Lecture-Topics#agile)
 * [git and GitHub Practices](Secondary-Lecture-Topics#git)
 
+My favorites were in the first category, and I think they really helped to streamline the course and enable students.  Click on the link for more details.
 
-#### What Happens Between Lectures
 
-* Homework feedback
-* Student assistance
-* Use of TA
+#### TAs
+
+I request that my TAs take on three daily documentation tasks:
+
+* I ask them to gather student comfort-to-panic scores from every student every day.
+* I ask them to write down any concepts or terms that I use while lecturing.  I look back at this list after each lecture, and this helps me detect whether I've breezed over something unintentionally, or whether a serendipitous discussion that went over well should be intentionally included at that point in future curriculum.
+* I ask them to take photos of the whiteboard when I have written a useful diagram or list that I'm about to erase.  Videos of my screen while lecturing are great, but having the whiteboard diagrams as well makes a big difference.  Someday we may have dual cameras like Confreaks, but for now...
+
+The first two are recorded by the TA in a shared Google Spreadsheet.  The photos are typically handed over by e-mail or Slack.
+
+
+#### Grading
+
+Finally, assignment review.  I do look at every submission for every student every day, and I grade each one.  My grading scale is in flux, but I expect that it will crystalize on the following options:
+
+* 0 - didn't turn it in
+* 1 - incomplete
+* 2 - complete
+* 3 - above expectations
+
+I previously used a six point scale to grade student assignments, but this led to too much variation in grading between students and across time (typically because I had different moods at different times!).
+
+I also provide comments on each submission, and make the generally useful comments available anonymously to all students on [homework feedback pages](http://tiyd-rails-2015-05.github.io/during/week3_feedback).
+
+I track homework grades in [a homegrown system](https://mentalmapper.herokuapp.com/), but I do not currently give students access to their grades (because the inconsistency of my six-point scale made me nervous).  This may change in the future.  I use the grades, plus concept-to-lecture and concept-to-assignment maps to determine which concepts I have taught well and which I have not.
+
+A video demo of this homegrown system can be found [here](https://www.youtube.com/watch?v=H0C80SMsFLE), although the functionality of this system is also in flux.
