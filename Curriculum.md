@@ -30,7 +30,9 @@ Weekend Assignment: [Currency Converter](https://github.com/masonfmatthews/rails
 
 #### Week 2 - OOP and Testing
 
-In week 2 I have one consistent codebase to work on through all three nightly assignments
+In week 2 I have one extended assignment (Battleship) for the first three nights.  It has enough complexity that it can keep them busy, and the OO concepts escalate the further they go.  This leads to a natural discussion of composition after night 1, enumerable after night 2, and bigger-picture design principles after night 3.
+
+I've also written the entire test suite in advance, and this is their first exposure to testing.  The assignment is "complete" when they make all the tests pass; at that point, they have a working Battleship game.  They start to get an appreciation for what tests accomplish, and then we're ready to jump into TDD on the last day of the week.
 
 Day 1: Inheritance and Testing
 
@@ -60,6 +62,10 @@ Weekend Assignment: [Employee Reviews](https://github.com/masonfmatthews/rails_a
 
 #### Week 3 - Databases and Rails Models
 
+The title of this week is a bit of a misnomer.  We never talk about the word "Rails" the whole time.  We do, however, start working with ActiveRecord as a solo gem, both for migrations and for models.  We also spend a whole day on pure SQL, just running through a few series of increasingly complex queries.
+
+My first time teaching Rails, I introduced Rails through views, then controllers.  This curriculum is the opposite approach (models, then controllers, then views), and I think it's much better this way.  Testing momentum also keeps up because it's easier to grok unit tests in isolation than it is to get controller tests as part of the Rails "labyrinth."
+
 Day 1: Databases and Migrations
 
 * Challenge: [if (Fizzbuzz)](https://github.com/masonfmatthews/rails_assignments/blob/master/challenges/if_challenge.rb)
@@ -87,6 +93,12 @@ Weekend Assignment: [Legacy Associations and Validations](https://github.com/mas
 
 
 #### Week 4 - APIs and Rails Controllers
+
+Still no HTML!  Week 4 introduces controllers strictly through APIs.  We do type the command `rails new` this week, but it's only for serving up and consuming APIs.  Don't get twitchy; stay the course.  HTML next week.
+
+The early focus on APIs has been a big hit with students and our Employer Advisory Board.  It's the way the world is going, so I'm quite happy to make a fuss about them before we even get to the true front end.
+
+It's also worth noting that this weekend assignment is the first truly open-ended assignment.  They are asked to consume two public APIs, merge the data together in a novel way, and serve up their own API.  I don't like to do open-ended assignments before this point, but this one has been really well received, so it seems like the right time.
 
 Day 1: The Web and APIs
 
@@ -116,6 +128,10 @@ Weekend Assignment: [Build-your-own API](https://github.com/masonfmatthews/rails
 
 #### Week 5 - HTML and Rails Views
 
+This week, the major pieces of Rails all fall into place.  The problems-of-the-day are really useful this week, and the students get into them.  They also make the "reveals" afterwards really big deals.
+
+Scaffold is introduced... and I know that's contentious.  I find that it's good to know about as a reference point, and I make a fuss about students not using it after the first one or two assignments.  In good news, the weekend project asks them to make four scaffold-like controllers, but they're only allowed to generate two scaffolds.  They have to do the other two by hand, and that's been a good exercise to walk them through what's necessary.
+
 Day 1: HTML and CSS
 
 * Challenge: [Discuss: Ruby](https://github.com/masonfmatthews/rails_assignments/blob/master/challenges/discuss_ruby.md)
@@ -144,6 +160,10 @@ Weekend Assignment: [Health Tracker](https://github.com/masonfmatthews/rails_ass
 
 #### Week 6 - Rails Features
 
+The unique part of this week is the weekend project.  This is our first cross-class project, and a pair of Rails students will build an app with a pair of front end students.  We ask them to work together in one codebase (not on two apps connected to an API), which forces more collaboration.  We figure that they have a 50/50 chance of working this way once they're out in the wild.  
+
+We also do NOT lecture the following Monday.  The students have to turn in the weekend assignment before class on Tuesday.  More on that below.
+
 Day 1: The Asset Pipeline, SCSS, and Bootstrap
 
 * Challenge: [Rails: ActiveRecord](https://github.com/masonfmatthews/rails_assignments/blob/master/challenges/rails_active_record.md)
@@ -171,6 +191,8 @@ Weekend Assignment: [Survey Opossum](https://github.com/masonfmatthews/rails_ass
 
 
 #### Week 7 - JavaScript
+
+As mentioned above, I do NOT lecture the first day of this week.  When working on the cross-class project, there are tons of things that can go wrong and cause strife, and we don't want
 
 Day 1: (Continuation of Weekend Project)
 

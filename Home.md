@@ -30,7 +30,7 @@ When teaching adults in an immersive environment, please keep the following in m
 
 * [Use pre-work to your advantage](Teaching-Principles#prework)
 * [Describe the future in advance](Teaching-Principles#future)
-* [Set clear objectives for student work](Teaching-Principles#objectives)
+* [Set clear objectives for student work (at least at first)](Teaching-Principles#objectives)
 * [Keep a board of lists]()
 * [Give students runway]()
 * [Stay on top of accountability](Teaching-Principles#accountability)
