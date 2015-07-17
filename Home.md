@@ -22,23 +22,23 @@ However, this overview hides many layers of complexity.  To dig one level deeper
 For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [the weekly course web pages](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing).
 
 
-#### A Few Comments on Immersive Teaching
+#### Lessons Learned
 
 You're no doubt wondering what the heck all those columns and colors meant on the spreadsheet.  Hold on to that question for a moment.  Before we go over that, let's talk about a few teaching principles.  There is, of course, much to say about teaching in general, teaching code, and how we learn as humans (we go into that [on a different page](Secondary-Lecture-Topics)).  I leave baseline teaching concepts to other sources, though, and just want to hit on a few techniques and concepts that are critical in this setting (and which may not be immediately obvious).
 
-When teaching adults in an immersive environment, please keep the following in mind:
+When teaching adults in an immersive environment, please try to do the following:
 
 * [Use pre-work to your advantage](Teaching-Principles#prework)
 * [Describe the future in advance](Teaching-Principles#future)
 * [Set clear objectives for student work (at least at first)](Teaching-Principles#objectives)
-* [Keep a board of lists]()
-* [Give students runway]()
-* [Assign pairs yourself]()
-* [Stay on top of accountability](Teaching-Principles#accountability)
+* [Keep a board of lists](Teaching-Principles#board)
+* [Give students runway](Teaching-Principles#runway)
+* [Assign pairs yourself](Teaching-Principles#pairs)
+* [Keep up with accountability](Teaching-Principles#accountability)
 * [Tell students what's going on in their own minds](Teaching-Principles#metacognition)
-* [Record lectures](Teaching-Principles#recording)
+* [Record your lectures](Teaching-Principles#recording)
 * [Gather student feedback often](Teaching-Principles#feedback)
-* [In lab time, make students ask questions in pairs]()
+* [Outside of lecture, make students ask questions in pairs](Teaching-Principles#questions)
 
 Of course, WAY more can be said than what I've outlined here.  Just wanted to get us started.
 
@@ -54,9 +54,9 @@ Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://
 * [Readings](Student-Activity-Types#readings) - mostly optional
 * [Workshops](Student-Activity-Types#workshops) - definitely optional
 
-This repository contains write-ups for all of these activities.  They take a variety of forms, from discussion challenges to typical interview questions to test-heavy assignments to cross-class projects.  As mentioned above, a full list of these tied with specific days of the curriculum can be found [here](All-Activities).
+This repository contains write-ups for all of these activities.  They take a variety of forms, from [discussion challenges](https://github.com/masonfmatthews/rails_assignments/blob/master/challenges/discuss_supporting_technologies.md) to [typical interview questions](https://github.com/masonfmatthews/rails_assignments/blob/master/challenges/if_challenge.rb) to [test-heavy assignments](https://github.com/masonfmatthews/rails_assignments/tree/master/assignments/battleship) to [legacy re-writes](https://github.com/masonfmatthews/rails_assignments/tree/master/assignments/auction_ajax) to [open-ended projets](https://github.com/masonfmatthews/rails_assignments/tree/master/projects/build_your_own_api) to [cross-class undertakings](https://github.com/masonfmatthews/rails_assignments/tree/master/projects/survey_opossum).  As mentioned above, a full list of these (tied with specific days of the curriculum) can be found [here](All-Activities).
 
-It's worth noting that many of the evening assignments and weekend projects
+It's worth noting that many of the evening assignments and weekend projects have secondary purposes.  I typically want students to get experience with real-world development practices, and the curriculum spreadsheet tracks these secondary purposes in the colored columns.  The following development practices match with the corresponding colors:
 
 * [Pair Programming](Secondary-Assignment-Goals#) *(grey)*
 * [Testing and TDD](Secondary-Assignment-Goals#) *(pink)*

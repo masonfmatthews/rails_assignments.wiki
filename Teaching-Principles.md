@@ -4,22 +4,20 @@ Prework is an important part of the program, and it's essential that students us
 
 #### <a name="future"></a> Describe the future in advance
 
+#### <a name="objectives"></a> Set clear objectives for student work (at least at first)
 
+#### <a name="board"></a> Keep a board of lists
 
-#### <a name="objectives"></a> Set clear objectives for student work
+#### <a name="runway"></a> Give students runway
 
+#### <a name="pairs"></a> Assign pairs yourself
 
-
-#### <a name="feedback"></a> Gather student feedback often
-
-
+#### <a name="accountability"></a> Keep up with accountability
 
 #### <a name="metacognition"></a> Tell students what's going on in their own minds
 
+#### <a name="recording"></a> Record your lectures
 
+#### <a name="feedback"></a> Gather student feedback often
 
-#### <a name="accountability"></a> Stay on top of accountability
-
-
-
-#### <a name="recording"></a> Record lectures
+#### <a name="questions"></a> Outside of lecture, make students ask questions in pairs
