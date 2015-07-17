@@ -24,13 +24,15 @@ For an extreme level of detail, you have two options.  If you prefer to read thr
 
 #### A Few Comments on Immersive Teaching
 
-You're no doubt wondering what the heck all those columns and colors meant on the spreadsheet.  Hold on to that question for a moment.  Before we go over that, let's talk about a few teaching principles.  There is, of course, much to say about teaching in general, teaching code, and how we learn as humans (I go into that [on a different page](Secondary-Lecture-Topics)).  I leave baseline teaching concepts to other sources, though, and just want to hit on a few techniques and concepts that are critical in this setting (and which may not be immediately obvious).
+You're no doubt wondering what the heck all those columns and colors meant on the spreadsheet.  Hold on to that question for a moment.  Before we go over that, let's talk about a few teaching principles.  There is, of course, much to say about teaching in general, teaching code, and how we learn as humans (we go into that [on a different page](Secondary-Lecture-Topics)).  I leave baseline teaching concepts to other sources, though, and just want to hit on a few techniques and concepts that are critical in this setting (and which may not be immediately obvious).
 
 When teaching adults in an immersive environment, please keep the following in mind:
 
 * [Use pre-work to your advantage](Teaching-Principles#prework)
 * [Describe the future in advance](Teaching-Principles#future)
 * [Set clear objectives for student work](Teaching-Principles#objectives)
+* [Keep a board of lists]()
+* [Make students ask questions in pairs]()
 * [Stay on top of accountability](Teaching-Principles#accountability)
 * [Tell students what's going on in their own minds](Teaching-Principles#metacognition)
 * [Record lectures](Teaching-Principles#recording)
@@ -41,7 +43,7 @@ Of course, WAY more can be said than what I've outlined here.  Just wanted to ge
 
 #### What Students Do
 
-Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you've noticed that we ask the students to do many different activities.  I break these down into the following categories:
+Okay, back to it.  If you chose to look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing), you noticed that I ask the students to do many different activities.  I break these down into the following categories:
 
 * [Challenges](Student-Activity-Types#challenges)
 * [Exercises/Problems-of-the-day](Student-Activity-Types#exercises)
