@@ -33,6 +33,7 @@ When teaching adults in an immersive environment, please keep the following in m
 * [Set clear objectives for student work (at least at first)](Teaching-Principles#objectives)
 * [Keep a board of lists]()
 * [Give students runway]()
+* [Assign pairs yourself]()
 * [Stay on top of accountability](Teaching-Principles#accountability)
 * [Tell students what's going on in their own minds](Teaching-Principles#metacognition)
 * [Record lectures](Teaching-Principles#recording)
@@ -73,7 +74,7 @@ Flow
 * 15-20 min - [Challenge](Student-Activity-Types#challenges) *(during weeks 3-9)*
 * 15-40 min - [Problem-of-the-Day](Student-Activity-Types#exercises) *(during weeks 1-5)*
 * 60-120 min - Instructor Lecture
-* 5-10 min - Homework Orientation
+* 5-10 min - Homework Kickoff
 
 Breaks happen when breaks are needed.  I usually don't like to go more than an hour without a break, but if I do, the break is longer.
 

@@ -1,6 +1,6 @@
 #### Week 1 - Ruby
 
-The first three days of this week cover the basics of procedural programming and data structures in Ruby, and are more in-depth discussions of what the students practiced in the [prework](http://tiyd-rails-2015-08.github.io/before/exercises.html).  It always appears in the first day that they're bored and you're going to slowly, but stay strong.  As long as students proceed to Hard and Nightmare modes when they finish Normal mode of the first assignment, they'll have plenty to do, and reality sets in in day 2 and they realize that they don't just GET everything.  Day 4 starts classes, which they didn't cover in prework.
+The first three days of this week cover the basics of procedural programming and data structures in Ruby, and are more in-depth discussions of what the students practiced in the [prework](http://tiyd-rails-2015-08.github.io/before/exercises.html).  It always appears in the first day that they're bored and you're going to slowly, but stay strong.  As long as students proceed to Hard and Nightmare modes when they finish Normal mode of the first assignment, they'll have plenty to do, and reality sets in in day 2 and they realize that they don't just GET everything.  Day 4 starts Classes, which they didn't cover in prework.
 
 Day 1: Control Flow and Variables
 
@@ -160,6 +160,8 @@ Weekend Assignment: [Health Tracker](https://github.com/masonfmatthews/rails_ass
 
 #### Week 6 - Rails Features
 
+Side note: Week 6 always seems to be the tired week.  Students are exhausted.  If I were to design a program like this from scratch, I'd probably do five weeks of lecture, then take a week off, then come back for 4 weeks of lecture.  Pushing through it works, but I suspect that recharging batteries would make weeks 6-9 more productive.
+
 The unique part of this week is the weekend project.  This is our first cross-class project, and a pair of Rails students will build an app with a pair of front end students.  We ask them to work together in one codebase (not on two apps connected to an API), which forces more collaboration.  We figure that they have a 50/50 chance of working this way once they're out in the wild.  
 
 We also do NOT lecture the following Monday.  The students have to turn in the weekend assignment before class on Tuesday.  More on that below.
@@ -192,13 +194,13 @@ Weekend Assignment: [Survey Opossum](https://github.com/masonfmatthews/rails_ass
 
 #### Week 7 - JavaScript
 
-As mentioned above, I do NOT lecture the first day of this week.  When working on the cross-class project, there are tons of things that can go wrong and cause strife, and we don't want
+As mentioned above, I do NOT lecture the first day of this week.  When working on the cross-class project, there are tons of things that can go wrong and cause strife.  Knowing that they have a day to regroup after a weekend without instructors keeps the in-group tensions down over the weekend.  Monday is also a good opportunity for us as instructors to do a scrum-style retrospective for them to see how it can work.
+
+This week's weekend project is different; there is a Thursday assignment (make AJAX work in legacy code) AND a short weekend assignment.  We get together on Friday morning to review the legacy assignment and kick off the project.
 
 Day 1: (Continuation of Weekend Project)
 
-* Challenge: None.
-* Problem-of-the-Day: None.
-* Assignment: Complete [Survey Opossum](https://github.com/masonfmatthews/rails_assignments/tree/master/projects/survey_opossum)
+* Assignment: (Complete [Survey Opossum](https://github.com/masonfmatthews/rails_assignments/tree/master/projects/survey_opossum))
 
 Day 2: JavaScript
 
@@ -221,6 +223,12 @@ Day 4: AJAX
 Weekend Assignment: [Todo App](https://github.com/masonfmatthews/rails_assignments/tree/master/projects/todo_app)
 
 #### Week 8 - Web App Patterns
+
+At this point, I try to introduce students to common web app patterns or problems that they'll experience over and over again.  We work more significantly with legacy code (also a hit with the Employer Advisory Board), and the evening assignment builds on the prior night again and again.
+
+The weekend assignment is their large-team project.  I take the best of the student submissions from the Gradebook assignment (week 6), fork it, add all the students to the repository, and create about 10 GitHub issues on various topics from class.  They are assigned to pairs, then take turns claiming issues.  Pull requests, code review, and merging cascades based on pair completion time.  Check out the weekend assignment link below for more details.
+
+I think this one's very similar to the real world, and the students say they get a lot out of it.
 
 Day 1: Indices, Complexity
 
@@ -249,11 +257,13 @@ Day 4: File Storage and S3
 
 #### Week 9 - Web App Patterns
 
+Similar to week 7, I do not lecture on Monday, but use the time to evaluate the weekend project as an entire class.  They've built an app as a large team, and they think they're done.  However, as we review the app in class, there are inevitably many bugs.  We list them out together, then brainstorm how it happened and what we should do, then we set them loose (in whatever team structure they've invented) to complete it Monday afternoon and evening.
+
+I do not treat this week as a review week; we continue to cover new topics.  However, I lighten up the evening assignments and ask them to work through the Ruby Koans over two nights.  I know that some instructors give them out earlier, but there's so much nuance in them that I feel like you need more experience to appreciate them.  They're also a nice breather prior to final projects (and they're fun).
+
 Day 1: (Continuation of Weekend Project)
 
-* Challenge: None.
-* Problem-of-the-Day: None.
-* Assignment: Complete [Take-a-Ticket: Gradebook](https://github.com/tiyd-rails-2015-05/gradebook_tickets)
+* Assignment: (Complete [Take-a-Ticket: Gradebook](https://github.com/tiyd-rails-2015-05/gradebook_tickets))
 
 Day 2: oAuth and DevOps
 
@@ -271,4 +281,4 @@ Day 4: Ruby on Not Rails
 
 * Challenge: [Discuss: Development](https://github.com/masonfmatthews/rails_assignments/blob/master/challenges/discuss_development.md)
 * Problem-of-the-Day: None.
-* Assignment: None.
+* Assignment: Students prepare final project pitches.  Instructor sleeps.
