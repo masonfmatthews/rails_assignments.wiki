@@ -93,7 +93,7 @@ My favorites were in the first category, and I think they really helped to strea
 
 I request that my TAs take on three daily documentation tasks:
 
-* I ask them to gather student comfort-to-panic scores from every student every day.
+* I ask them to gather student [comfort-to-panic scores](https://www.youtube.com/watch?v=QMFqhldeCZY) from every student every day.
 * I ask them to write down any concepts or terms that I use while lecturing.  I look back at this list after each lecture, and this helps me detect whether I've breezed over something unintentionally, or whether a serendipitous discussion that went over well should be intentionally included at that point in future curriculum.
 * I ask them to take photos of the whiteboard when I have written a useful diagram or list that I'm about to erase.  Videos of my screen while lecturing are great, but having the whiteboard diagrams as well makes a big difference.  Someday we may have dual cameras like Confreaks, but for now...
 
