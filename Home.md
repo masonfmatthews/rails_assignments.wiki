@@ -50,7 +50,7 @@ Okay, back to it.  If you decided to look at [the curriculum spreadsheet](https:
 * [Challenges](Student-Activity-Types#challenges)
 * [Exercises/Problems-of-the-day](Student-Activity-Types#exercises)
 * [Assignments](Student-Activity-Types#assignments)
-* [Projects](Student-Activity-Types#)
+* [Projects](Student-Activity-Types#projects)
 * [Readings](Student-Activity-Types#readings) - mostly optional
 * [Workshops](Student-Activity-Types#workshops) - definitely optional
 
@@ -102,7 +102,9 @@ The first two are recorded by the TA in a shared Google Spreadsheet.  The photos
 
 #### Grading
 
-Finally, assignment review.  I do look at every submission for every student every day, and I grade each one.  My grading scale is in flux, but I expect that it will crystalize on the following options:
+Finally, assignment review.  I do look at every submission for every student every day, and I grade each one.  I like to have students sit next to me as I grade so that they can hear all of my thoughts, and I end up sitting with each student about once every two days.
+
+My grading scale is in flux, but I expect that it will crystalize on the following options:
 
 * 0 - didn't turn it in
 * 1 - incomplete
