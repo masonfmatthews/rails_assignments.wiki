@@ -1,6 +1,6 @@
 Welcome!  If you're reading this, let's assume that you're interested in teaching aspiring software developers.  This wiki offers advice and structure on this topic, and it assumes that the material is being taught to adults in an immersive code school environment.  
 
-Specifically, this is a Ruby and Rails curriculum being taught over 9 weeks of lecture at the Iron Yard campus in Durham, NC, and was developed by Mason F. Matthews.  Lectures are assumed to last between 3 and 3.5 hours (including break time) and to occur 4 days per week.  It's likely that some of this applies in other settings/cities and to other courses, but your mileage may vary.
+Although the lessons learned and approach to lecture are useful for teaching any technology, the specific topics and assignments are for Ruby/Ruby on Rails.  This curriculum is being taught over 9 weeks of lecture at the Iron Yard campus in Durham, NC, and was developed by Mason F. Matthews.  Lectures are assumed to last between 3 and 3.5 hours (including break time) and to occur 4 days per week.
 
 
 #### Overview
@@ -104,6 +104,8 @@ The first two are recorded by the TA in a shared Google Spreadsheet.  The photos
 
 Finally, assignment review.  I do look at every submission for every student every day, and I grade each one.  I like to have students sit next to me as I grade so that they can hear all of my thoughts, and I end up sitting with each student about once every two days.
 
+I also provide written comments on each submission, and make the generally useful comments available anonymously to all students on [homework feedback pages](http://tiyd-rails-2015-05.github.io/during/week3_feedback).
+
 My grading scale is in flux, but I expect that it will crystalize on the following options:
 
 * 0 - didn't turn it in
@@ -112,8 +114,6 @@ My grading scale is in flux, but I expect that it will crystalize on the followi
 * 3 - above expectations
 
 I previously used a six point scale to grade student assignments, but this led to too much variation in grading between students and across time (typically because I had different moods at different times!).
-
-I also provide comments on each submission, and make the generally useful comments available anonymously to all students on [homework feedback pages](http://tiyd-rails-2015-05.github.io/during/week3_feedback).
 
 I track homework grades in [a homegrown system](https://mentalmapper.herokuapp.com/), but I do not currently give students access to their grades (because the inconsistency of my six-point scale made me nervous).  This may change in the future.  I use the grades, plus concept-to-lecture and concept-to-assignment maps to determine which concepts I have taught well and which I have not.
 
