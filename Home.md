@@ -38,6 +38,7 @@ When teaching adults in an immersive environment, please try to do the following
 * [Tell students what's going on in their own minds](Teaching-Principles#metacognition)
 * [Record your lectures](Teaching-Principles#recording)
 * [Gather student feedback often](Teaching-Principles#feedback)
+* [Be rigorous about one-on-ones](Teaching-Principles#1on1s)
 * [Outside of lecture, make students ask questions in pairs](Teaching-Principles#questions)
 
 Of course, WAY more can be said than what I've outlined here.  Just wanted to get us started.

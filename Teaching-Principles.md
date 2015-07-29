@@ -102,6 +102,24 @@ I also gather this score for each assignment, but it's part of [a bigger survey]
 Finally, I ask the students for substantial feedback at the end of each cohort using [this survey](https://docs.google.com/forms/d/1m2dhXIgTpDmQ1idjTsdCp-7y2QCBrIs14kqlKxWpC2E/viewform?usp=send_form).
 
 
+#### <a name="1on1s"></a> Be rigorous about one-on-ones
+
+I'll discuss homework review later, but in short, I end up reviewing homework side-by-side with each student about once every two or three days.  Despite this built-in contact time, I think it's important to rigorously hold one-on-ones.
+
+I hold one one-on-one each day, so each student has one every three weeks when I have full class.  Each one is 15 minutes long, and I tell them that we're not suppose to talk about technical questions or areas of confusion.  I ask them how the class is going, and if they have any thoughts, concerns, criticisms, or suggestions which they'd like to share.  I explicitly for modifications to my teaching style.
+
+Even though this officially totals 45 minutes per student per cohort, it makes a big difference in the quality of interactions.  I think that it accomplishes the following:
+
+* They make it clear that I'm happy to talk on a non-technical level
+* They encourage a class-wide culture of openness to constructive criticism
+* They allow for any venting that might need to occur
+* It makes them more likely to approach me at other times
+* I get a better understanding of student personalities
+* I find out how I'm messing up!
+
+Of course, rigor and consistency in holding these meetings is important.  Otherwise, none of those benefits are guaranteed.
+
+
 #### <a name="questions"></a> Outside of lecture, make students ask questions in pairs
 
 This is a quick thing to say, but an important one.  I don't let students ask me questions by themselves during lab time.  They first have to ask another student (or the TA), and if they can't figure it out together, they have to come to me together.  This is good because (a) students who know something get to practice teaching it, which solidifies it for them, (b) they get to know each other, and (c) I answer questions once instead of twice.  When I tell students all of these reasons, they seem happy to abide by the rule.
