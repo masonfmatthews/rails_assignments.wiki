@@ -116,6 +116,6 @@ My grading scale is in flux, but I expect that it will crystalize on the followi
 
 I previously used a six point scale to grade student assignments, but this led to too much variation in grading between students and across time (typically because I had different moods at different times!).
 
-I track homework grades in [a homegrown system](https://axyoms.com/), but I do not currently give students access to their grades (because the inconsistency of my six-point scale made me nervous).  This may change in the future.  I use the grades, plus concept-to-lecture and concept-to-assignment maps to determine which concepts I have taught well and which I have not.
+I track homework grades in [a homegrown system](http://axyoms.com/), but I do not currently give students access to their grades (because the inconsistency of my six-point scale made me nervous).  This may change in the future.  I use the grades, plus concept-to-lecture and concept-to-assignment maps to determine which concepts I have taught well and which I have not.
 
 A video demo of this homegrown system can be found [here](https://www.youtube.com/watch?v=H0C80SMsFLE), although the functionality of this system is also in flux.
