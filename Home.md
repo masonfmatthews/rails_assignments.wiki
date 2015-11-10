@@ -19,7 +19,7 @@ From the widest point of view, here is the curriculum by week:
 
 However, this overview hides many layers of complexity.  To dig one level deeper and see broad daily topics (plus the reasoning behind some of the ordering decisions, plus the assignments, challenges, and exercises for each day), read [the detailed curriculum outline](Curriculum).
 
-For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [the weekly course web pages](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1cSFizlFuGq9_-kdYLrFTDOqAk3td9gXySBT6E1GXwZ8/edit?usp=sharing).
+For an extreme level of detail, you have two options.  If you prefer to read through the content linearly, explore [the weekly course web pages](http://tiyd-rails-2015-08.github.io/during/weeks).  If you would rather see the curriculum in a matrix, take a look at [the curriculum spreadsheet](https://docs.google.com/spreadsheets/d/1X8dqxh3sfOcieUekKwtCnab90KoX_ao46XqL8Mlja1g/edit?usp=sharing).
 
 
 #### Lessons Learned
@@ -53,7 +53,6 @@ Okay, back to it.  If you decided to look at [the curriculum spreadsheet](https:
 * [Assignments](Student-Activity-Types#assignments)
 * [Projects](Student-Activity-Types#projects)
 * [Readings](Student-Activity-Types#readings) - mostly optional
-* [Workshops](Student-Activity-Types#workshops) - definitely optional
 
 This repository contains write-ups for all of these activities.  They take a variety of forms, from [discussion challenges](https://github.com/masonfmatthews/rails_assignments/blob/master/challenges/discuss_supporting_technologies.md) to [typical interview questions](https://github.com/masonfmatthews/rails_assignments/blob/master/challenges/if_challenge.rb) to [test-heavy assignments](https://github.com/masonfmatthews/rails_assignments/tree/master/assignments/battleship) to [legacy re-writes](https://github.com/masonfmatthews/rails_assignments/tree/master/assignments/auction_ajax) to [open-ended projets](https://github.com/masonfmatthews/rails_assignments/tree/master/projects/build_your_own_api) to [cross-class undertakings](https://github.com/masonfmatthews/rails_assignments/tree/master/projects/survey_opossum).  As mentioned above, a full list of these (tied with specific days of the curriculum) can be found [here](All-Activities).
 
